@@ -1,0 +1,229 @@
+# Changelog
+
+All notable commit-by-commit progressions for this project are documented in this file (most recent first).
+
+---
+
+## [9f4eeda] - 2026-12-29 15:15:25 IST
+
+- **Progression**: `02e6b30` --> `22c8313` --> `9f4eeda`
+- **Old Commit Hash**: `02e6b30`
+- **New Commit Hash**: `9f4eeda`
+- **Timestamp (IST)**: `2026-12-29 15:15:25 IST`
+- **Commit Message**: `feat: persist bookmarks and scores locally`
+
+### Progression Summary
+Added awareva_app/lib/services/local_storage.dart to save and load bookmarks and best scores as one JSON document in SharedPreferences.
+Handled corrupt JSON, wrong types and storage exceptions by falling back to empty state, and exposed lastSaveError on AppState.
+Refactored AppState to use LocalStorage for load, toggleBookmark and setBestScore; flutter analyze reported no issues.
+
+### Keylogger Report
+The newest log, 2026-12-29__15-03-09.log, recorded the prompt asking for SharedPreferences JSON storage with error handling.
+It shows the requested save/load behavior, analyze run and persist commit message.
+The next prompt about progress helpers is also being typed; setup and the keylogger source were not modified.
+
+---
+
+## [02e6b30] - 2026-12-29 15:14:07 IST
+
+- **Progression**: `488c8ab` --> `0f391ef` --> `02e6b30`
+- **Old Commit Hash**: `488c8ab`
+- **New Commit Hash**: `02e6b30`
+- **Timestamp (IST)**: `2026-12-29 15:14:07 IST`
+- **Commit Message**: `feat: add awareva app state`
+
+### Progression Summary
+Added awareva_app/lib/state/app_state.dart with a ChangeNotifier AppState for bookmarks and best quiz scores.
+Implemented load, isBookmarked, toggleBookmark, getBestScore and setBestScore, persisted through SharedPreferences.
+flutter analyze reported no issues.
+
+### Keylogger Report
+The newest log, 2026-12-29__15-03-09.log, recorded the prompt requesting ChangeNotifier AppState with bookmarks and best scores.
+It shows the toggleBookmark, setBestScore and getBestScore methods plus analyze and commit.
+The next prompt about JSON storage is also being typed; setup and the keylogger source were not modified.
+
+---
+
+## [488c8ab] - 2026-12-29 15:13:13 IST
+
+- **Progression**: `535a47e` --> `293fbe3` --> `488c8ab`
+- **Old Commit Hash**: `535a47e`
+- **New Commit Hash**: `488c8ab`
+- **Timestamp (IST)**: `2026-12-29 15:13:13 IST`
+- **Commit Message**: `feat: add sample question`
+
+### Progression Summary
+Added awareva_app/lib/data/sample_questions.dart with 24 quiz questions covering all six sample legal topics.
+Each question has four options, a correctIndex, a plain-language explanation and a difficulty level.
+Made the question list non-const so constructor assertions on options and correctIndex run at runtime; flutter analyze reported no issues.
+
+### Keylogger Report
+The newest log, 2026-12-29__15-03-09.log, recorded the prompt asking for sample quiz questions with four options and explanations.
+It also shows the next prompt being typed after the commit request.
+The recorded activity matches this quiz-question commit; setup and the keylogger source were not modified.
+
+---
+
+## [535a47e] - 2026-12-29 15:10:27 IST
+
+- **Progression**: `693f2d1` --> `9569858` --> `535a47e`
+- **Old Commit Hash**: `693f2d1`
+- **New Commit Hash**: `535a47e`
+- **Timestamp (IST)**: `2026-12-29 15:10:27 IST`
+- **Commit Message**: `feat: add sample legal topics`
+
+### Progression Summary
+Added awareva_app/lib/data/sample_topics.dart with six legal awareness topics: workplace safety, online rights, consumer protection, traffic rules, harassment and reporting, and right to information.
+Extended the Topic model with explanation, examples, key points and law references, with JSON support.
+Each sample topic carries a summary, explanation, real-life examples, takeaways and the relevant Indian laws; flutter analyze reported no issues.
+
+### Keylogger Report
+The newest log, 2026-12-29__15-03-09.log, recorded the prompt listing all six legal awareness topics.
+It shows the requested summaries, explanations, examples, key points and law references plus analyze and commit.
+That matches this commit; setup and the keylogger source were not modified.
+
+---
+
+## [693f2d1] - 2026-12-29 15:08:39 IST
+
+- **Progression**: `65624b0` --> `928fc99` --> `693f2d1`
+- **Old Commit Hash**: `65624b0`
+- **New Commit Hash**: `693f2d1`
+- **Timestamp (IST)**: `2026-12-29 15:08:39 IST`
+- **Commit Message**: `feat: add topic and quiz models`
+
+### Progression Summary
+Added the immutable Topic model with id, title, category, summary, read time and lesson count.
+Added the QuizQuestion model with options, correct answer, explanation and easy/medium/hard difficulty.
+Both models support JSON serialization, and flutter analyze reported no issues.
+
+### Keylogger Report
+The newest log, 2026-12-29__15-03-09.log, recorded the prompt to create Topic and QuizQuestion models.
+It shows the request for both models followed by flutter analyze and a feat commit message.
+That matches this commit; setup and the keylogger source were not modified.
+
+---
+
+## [65624b0] - 2026-12-29 15:07:41 IST
+
+- **Progression**: `278cb7b` --> `e7157ab` --> `65624b0`
+- **Old Commit Hash**: `278cb7b`
+- **New Commit Hash**: `65624b0`
+- **Timestamp (IST)**: `2026-12-29 15:07:41 IST`
+- **Commit Message**: `feat: add awareva theme`
+
+### Progression Summary
+Added awareva_app/lib/theme/app_theme.dart with a legal navy palette and light and dark Material 3 themes.
+Defined teal and gold accents plus success, warning, danger and info status colors.
+Wired AppTheme.light and AppTheme.dark into MaterialApp in main.dart and confirmed flutter analyze is clean.
+
+### Keylogger Report
+The newest log, 2026-12-29__15-03-09.log, recorded the prompt asking for the legal navy theme.
+It shows the request for teal, gold and status colors in app_theme.dart followed by analyze and commit.
+That matches this theme commit; setup and the keylogger source were not modified.
+
+---
+
+## [278cb7b] - 2026-12-29 15:06:19 IST
+
+- **Progression**: `bb30d78` --> `0d58425` --> `278cb7b`
+- **Old Commit Hash**: `bb30d78`
+- **New Commit Hash**: `278cb7b`
+- **Timestamp (IST)**: `2026-12-29 15:06:19 IST`
+- **Commit Message**: `feat: scaffold awareva flutter project`
+
+### Progression Summary
+Created the awareva_app Flutter project scaffold with Android, web, desktop and iOS targets.
+Added the shared_preferences dependency and its platform plugins to the app pubspec.
+Verified the new project with flutter analyze, which reported no issues.
+
+### Keylogger Report
+The newest log, 2026-12-29__15-03-09.log, recorded the prompt asking for the awareva_app scaffold.
+It shows the typed request to create the Flutter project, add shared_preferences, analyze and commit.
+That matches this scaffold commit; the setup folder and keylogger source were not modified.
+
+---
+
+## [e30188f] - 2026-12-29 12:09:10 IST
+
+- **Progression**: `66c7859` --> `d0e0a08` --> `e30188f`
+- **Old Commit Hash**: `d0e0a08`
+- **New Commit Hash**: `e30188f`
+- **Timestamp (IST)**: `2026-12-29 12:09:10 IST`
+- **Commit Message**: `feat(ui): add app shell and navigation`
+
+### Progression Summary
+Created the Flutter Android and web scaffold for the RainWater Calculator.
+Added a Material 3 app shell with bottom navigation and light/dark theme foundations.
+Captured the first working dashboard state and added a navigation widget test.
+
+### Keylogger Report
+No keylogger log file is currently available in setup/keylogger/Windows/logs/.
+No keylogger activity could be compared with this M1 app-shell checkpoint.
+The keylogger remains source-only and is not being reported as running or logging.
+
+---
+
+## [66c7859] - 2026-12-29 12:09:10 IST
+
+- **Progression**: `050b375` --> `66c7859`
+- **Old Commit Hash**: `050b375`
+- **New Commit Hash**: `66c7859`
+- **Timestamp (IST)**: `2026-12-29 12:09:10 IST`
+- **Commit Message**: `docs: add RainWater Calculator implementation plan`
+
+### Progression Summary
+Defined the RainWater Calculator goal, screens, navigation, and offline persistence model.
+Added milestones for the app shell, calculator, history, dashboard, guide, settings, and verification.
+Recorded the target six screenshots and identified Flutter SDK and Android toolchain as setup risks.
+
+### Keylogger Report
+No keylogger log file is currently available in setup/keylogger/Windows/logs/.
+No keylogger activity could be compared with this documentation-only checkpoint.
+The keylogger remains source-only and is not being reported as running or logging.
+
+---
+
+## [a2b4a70] - 2026-12-10 23:51:22 IST
+
+- **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
+- **Old Commit Hash**: `a46535e`
+- **New Commit Hash**: `a2b4a70`
+- **Timestamp (IST)**: `2026-12-10 23:51:22 IST`
+- **Commit Message**: `chore(template): single-copy agent layout and 5-step build prompt`
+
+### Progression Summary
+Removed the duplicate root .agents/, keylogger/ and .opencode/commands copies so setup/ is the single home for the agent.
+Added a root opencode.json that registers the nested skill, loads setup/AGENTS.md and defines /commit from setup/COMMIT_COMMAND.md.
+Renamed the app folder SRC/ to Source-Code/ and rewrote PROMPT.md as a five-step build plan with commit checkpoints, screenshots, APK and AAB output.
+Deleted the 53.63 MB apk/app-release.apk artifact and repointed setup docs, SKILL.md and update_changelog.py to setup/ paths.
+
+### Keylogger Report
+setup/keylogger/Windows/logs/2026-12-10__22-20-26.log (6.8 KB) covers this session in VS Code on application-02.
+It records the OpenCode chat asking which files matter, the request to stop duplicating the agent, and the SRC to Source-Code rename.
+It also shows edits to PROMPT.md, README.md and COMMIT_COMMAND.md, plus typing /commit.
+A newer log, 2026-12-10__23-00-00.log, is empty, and no root keylogger/ logs exist because that folder was removed.
+
+---
+
+## [a46535e] - 2026-12-10 22:34:40 IST
+
+- **Progression**: `None (Initial Commit)` --> `a46535e`
+- **Old Commit Hash**: `None (Initial Commit)`
+- **New Commit Hash**: `a46535e`
+- **Timestamp (IST)**: `2026-12-10 22:34:40 IST`
+- **Commit Message**: `first commit on the opencode`
+
+### Progression Summary
+Added the commit-progression-changelog-builder skill and the /commit slash command.
+Documented the mandatory two-commit changelog workflow in AGENTS.md and PROMPT.md.
+Promoted the keylogger to keylogger/ with logs/.gitkeep tracked and binaries/logs ignored.
+Captured the initial project template (docs, assets, APK) in the repository's first commit.
+
+### Keylogger Report
+keylogger/Windows/logs/ contains only .gitkeep; no promoted-keylogger .log exists for this session.
+The active keylogger is klog_main.exe (pid 11636) running from setup/keylogger/Windows/, writing to setup logs.
+Its newest log, 2026-12-10__22-20-26.log, records the VS Code edits and git add/commit typing behind this commit.
+No root-path keylog matched this commit; start the promoted keylogger/Windows copy to populate that folder.
+
+---
